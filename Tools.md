@@ -76,3 +76,10 @@ Ex. ["_easy", "_normal", "_hard"]
 `difficultyN.json`  
 Where the larger the number, the greater the difficulty. MUST match the difficulties in the difficulty indices list.
 * _Number of Lanes_: The number of lanes per step zone.
+
+# Mod Packaging
+
+## PCK Packer
+
+PCKPacker.tscn packages mods to be released or playtested.
+See
