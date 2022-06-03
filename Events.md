@@ -46,6 +46,7 @@ func miss_sustain_part_enrage_opponent2(dir, strum_time):
     # Some event here
 ```
 
+## How to Create Note Events
 To edit an existing note to call a function:
 1. Go to the desired chart file, open the Lanes dictionary, and open the desired lane array.
 2. Open the specific note array and find the note you wish to edit.
