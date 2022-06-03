@@ -30,4 +30,32 @@ To create events that the level will parse:
     - _Funcref Arguments_: The arguments to call the function with. MUST match the number of arguments the function takes (or less if there are default values).
 6. Repeat for all events you wish to add. To create a list of events of a different type, create a new ResourceList resource.
 
+# Note Events
+
+Note events are a little bit stricter than game events. They must be defined in your level file with the following name convention:
+```gdscript
+func [hit/miss]_[note/sustain_part]_[event_name]_[performer](dir, strum_time):
+    # Your code here
+
+# Example of an already existing function:
+func hit_note_default_player(dir, strum_time):
+    hit_note_player(dir, strum_time)
+
+# Example of something you could do:
+func miss_sustain_part_enrage_opponent2(dir, strum_time):
+    # Some event here
+```
+
+To edit an existing note to call a function:
+1. Go to the desired chart file, open the Lanes dictionary, and open the desired lane array.
+2. Open the specific note array and find the note you wish to edit.
+3. There are two ways you can do this:
+    1. Create a new note scene that predefines the parameters you wish to change (better for custom notes). Then add that note to the lanes in your level and set the `note_type` value to the index of that custom note in your lanes.
+    2. Add a key called `note_data` with a Dictionary (better for making regular notes call events). Within that dictionary, you can define any of the following keys:
+        * `regular_hit_action`: Takes a string for the event to call upon the note being hit.
+        * `sustain_hit_action`: Takes a string for the event to call upon each sustain part being hit.
+        * `regular_miss_action`: Takes a string for the event to call upon the note being missed.
+        * `sustain_miss_action`: Takes a string for the event to call upon each sustain part being missed.
+        * `ai_miss`: Takes a bool for whether or not the computer performers should purposefully miss this note. (Good for doing something funny with opponents missing notes, or notes that the botplay AI should miss on purpose.)
+
 [1]: if you're thinking "wow! it sucks to try and find what i'm looking for in this giant list of resource types!" yeah you're right. [this is a Godot problem, one that can hopefully be fixed](https://github.com/godotengine/godot-proposals/issues/18)
