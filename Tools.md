@@ -50,9 +50,9 @@ Input parameters for the following variables, and run the scene with F6.
 
 * _JSON Name_: The name of the JSON(s) to convert. Your song MUST be in `res://packages/(your mod name)/songs/(the JSON name)`.
 * _Mod Name_: The name of the folder your mod resides in, i.e. the `(your mod name)` of `res://packages/(your mod name)`.
-* _Inst Name and Ext_: Name and extension of the instrumental file.  
+* _Inst Name and Ext_: Name and extension of the instrumental file. MUST be in `res://packages/(your mod name)/songs/(the JSON name)`.  
 Ex. `Inst.ogg`
-* _Vocals Name and Ext_: Name and extension of the vocals file.  
+* _Vocals Name and Ext_: Name and extension of the vocals file. MUST be in `res://packages/(your mod name)/songs/(the JSON name)`.  
 Ex. `Voices.ogg`
 * _Result Suffixes_: What each filename should end with depending on the difficulty. MUST match the number of difficulties.  
 Ex. ["_easy", "_normal", "_hard"]
