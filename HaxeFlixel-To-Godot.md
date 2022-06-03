@@ -9,8 +9,8 @@ For any ParallaxLayer you add to a ParallaxBackground, if you want it to act lik
 Use `GodotX.get_haxeflixel_lerp([your lerp constant])`.
 
 ## How to do the thing Spirit does
-Currently only for 2D AnimatedSprites.
-Create an instance of HXF_GhostTrail.tscn and make sure it is above the sprite you're trailing in the scene tree.
+Currently only for 2D AnimatedSprites.  
+Create an instance of HXF_GhostTrail.tscn and make sure it is above the sprite you're trailing in the scene tree.  
 You can set the following properties:
 * _Lead Sprite Path_: Set the NodePath of the sprite to trail.
 * _Initial Properties_: Names of the properties to set upon _ready() being called.
