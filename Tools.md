@@ -81,5 +81,5 @@ Where the larger the number, the greater the difficulty. MUST match the difficul
 
 ## PCK Packer
 
-PCKPacker.tscn packages mods to be released or playtested.
-See
+PCKPacker.tscn packages mods to be released or playtested.  
+See [here](https://github.com/this-is-bennyk/FNF-Benjine#exporting-your-mod) on how to do that.
