@@ -1,5 +1,5 @@
 # Welcome to the Benjine wiki!
-Look at the pages to see how to properly set up a project and create custom assets for a Benjine mod.
+Look at the pages to see how to properly set up a project and create custom assets for a Benjine mod.  
 Note: The Benjine assumes you have some sort of experience working with the Godot game engine. Please do not ask me how to use Godot.
 
 # Roadmap
