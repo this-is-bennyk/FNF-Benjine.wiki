@@ -2,7 +2,7 @@
 Look at the pages to see how to properly set up a project and create custom assets for a Benjine mod.
 
 # Roadmap
-**Advanced Mods**: Mods that are a custom experience and separate from what the Benjine provides. You will be able to select them on startup.
+**Advanced Mods**: Mods that are a custom experience and separate from what the Benjine provides. You will be able to select them on startup.  
 **Benjine Tools**: Some resources are cumbersome to edit in the file inspector alone (especially arrays / dictionaries). In the future, there will be tools to simplify this process.
 
 # Known Issues
