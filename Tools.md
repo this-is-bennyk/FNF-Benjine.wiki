@@ -1,5 +1,5 @@
 Here's a list of all custom-made tools in the Benjine to assist in porting FNF-style assets to the Benjine.  
-Note: there are more tools than what's listed here, but they were mostly for one-off deals like generating the font sheets. Therefore, I'm not documenting them.
+Note: there are more tools than what's listed here, but they are either incomplete or one-off deals like generating the font sheets. Therefore, I'm not documenting them.
 
 # Graphics
 
@@ -38,3 +38,12 @@ Ex. res://packages/fnf/characters/spirit/spirit
 * _Save Path_: Path to the output SpriteFrames. Input a new resource path EXCEPT for the extension.  
 Ex. res://packages/fnf/characters/spirit/Spirit
 * _Optimize_: Deprecated, and will be removed. Please leave it on. Why would you not want to optimize the file?
+
+# Charting
+
+## Chart Parser
+
+ChartParser.tscn assists in converting JSON charts to Benjine's SongChart resource.  
+Input parameters for the following variables, and run the scene with F6.
+
+* _JSON Name_: The name of the JSON(s) to convert. Your song MUST be in `res://packages/(your mod name)/songs/(the JSON name)`.
