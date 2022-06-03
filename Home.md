@@ -5,6 +5,10 @@ Look at the pages to see how to properly set up a project and create custom asse
 **Advanced Mods**: Mods that are a custom experience and separate from what the Benjine provides. You will be able to select them on startup.  
 **Benjine Tools**: Some resources are cumbersome to edit in the file inspector alone (especially arrays / dictionaries). In the future, there will be tools to simplify this process.
 
+# Possibilities
+Things I'd like to make, but am not guaranteeing to be on the roadmap.  
+**TextureAtlas Support**: A  
+
 # Known Issues
 - **Stuff in arrays / dictionaries sometimes aren't saved!**  
 I know, but unfortunately, that's a Godot issue.  
