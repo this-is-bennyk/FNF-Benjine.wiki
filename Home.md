@@ -7,7 +7,8 @@ Look at the pages to see how to properly set up a project and create custom asse
 
 # Possibilities
 Things I'd like to make, but am not guaranteeing to be on the roadmap.  
-**TextureAtlas Support**: A  
+**TextureAtlas Support**: You know how Sonic and BF were animated in FNFHD? I want to do that.  
+**Benjine Charter**: Sure, using other charters is nice, but one tailored to the file format of this engine would be better at some point.
 
 # Known Issues
 - **Stuff in arrays / dictionaries sometimes aren't saved!**  
