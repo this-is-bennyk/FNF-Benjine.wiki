@@ -12,7 +12,7 @@ You can then customize the following export variables of the `Level`:
 * _HUD_: A node that shows the stats and health of the player. For 2D levels, it will typically also hold the step zones.
 * _Default Position_: The fallback position for the camera if no performers exist.
 
-The rest of the level is up to you / whoever's designing the levels. Take a look inside the `levels` folder in the `fnf` package for examples, as well as the HaxeFlixel to Godot page for transitioning certain aspects of FNF to the Benjine.
+The rest of the level is up to you / whoever's designing the levels. Take a look inside the `levels` folder in the `fnf` package for examples, as well as the [HaxeFlixel to Godot](https://github.com/this-is-bennyk/FNF-Benjine/wiki/HaxeFlixel-To-Godot) page for transitioning certain aspects of FNF to the Benjine.
 
 # Advanced Levels
 If you plan to have custom events or effects that require code in your level, the first thing you should do is extend the script of the level file BEFORE setting any of the above properties. This way, you don't have to deal with accidentally losing the data you set for `Level`'s export variables.
