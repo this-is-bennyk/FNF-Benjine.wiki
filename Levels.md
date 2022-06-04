@@ -49,6 +49,44 @@ func do_pre_level_story_event():
 func do_pre_level_freeplay_event():
     # Same deal as do_pre_level_story_event, but is called during freeplay instead of story mode.
 
+func do_level_specific_prep():
+    # A special function that typically does nothing in a basic level.
+    # Can be used for edge case initialization of variables (ex. changing the idle frequency of characters for specific levels)
+
+    # Typically holds a switch statement that could look something like this:
+    match song_data.name:
+        "First song name":
+            # Do something here
+        "Second song name", "Third song name':
+            # Do something that is common between both of these songs
+        # ...
+
+func start_level_part_2():
+    # If you want to do a countdown-less song, here's what I recommend for the time being:
+    # (Notice: I do need to test this to make sure it 100% works but this should be correct)
+    Conductor.play_level_song(song_chart, level_info)
+
+    can_pause = true
+    set_process(true)
+    set_process_input(true)
+
+    Conductor.connect("finished", self, "on_conductor_song_finished")
+
+func on_update(delta):
+    # MUST start with:
+    .on_update(delta)
+
+    # Otherwise you can add more logic.
+    # Recommended to check death for an early out:
+    if dying:
+        return
+
+    # ...
+
+func set_cam_follow_point(char_to_follow):
+    # MUST start with:
+    .set_cam_follow_point(char_to_follow)
+
 ```
 
 In theory, you can also override other parts of the level if you know what you're doing.
