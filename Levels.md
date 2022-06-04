@@ -17,5 +17,41 @@ The rest of the level is up to you / whoever's designing the levels. Take a look
 # Advanced Levels
 If you plan to have custom events or effects that require code in your level, the first thing you should do is extend the script of the level file BEFORE setting any of the above properties. This way, you don't have to deal with accidentally losing the data you set for `Level`'s export variables.
 
+## Overwritable Functions
+
+```gdscript
+func set_preload_variables():
+    # For overwriting any of the following variables that preloads data into your level:
+    countdown_voices = [
+        preload("path/to/your_sound_1.ogg/mp3"),
+        preload("path/to/your_sound_2.ogg/mp3"),
+        preload("path/to/your_sound_3.ogg/mp3"),
+        preload("path/to/your_sound_4.ogg/mp3")
+    ]
+    popup_combo = preload("path/to/your_popup_combo_scene.tscn/scn")
+    # Miss sounds will be put here as well asap
+
+func handle_prev_transition():
+    # For creating custom transitions into your level.
+
+func do_pre_level_story_event():
+    # Does an event before the start of a level (ex. a textbox, in-game cutscene, etc.)
+    # MUST either of the following:
+
+    # some_object could also be the self, i.e. just connect(...)
+    some_object.connect("signal_that_indicates_finished", self, "start_level_part_2" OR "_some_func_that_calls_start_level_part_2", [], CONNECT_DEFERRED | CONNECT_ONESHOT)
+
+    # OR keep it as its default (already in Level.gd):
+    start_level_part_2()
+
+    # DO NOT USE YIELD STATEMENTS, AS THEY ARE UNRELIABLE WITH SWITCHING STATES.
+
+func do_pre_level_freeplay_event():
+    # Same deal as do_pre_level_story_event, but is called during freeplay instead of story mode.
+
+```
+
+In theory, you can also override other parts of the level if you know what you're doing.
+
 ## Textboxes
 Currently, modded textboxes aren't supported, but I will be fixing that asap
