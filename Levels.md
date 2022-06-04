@@ -57,7 +57,7 @@ func do_level_specific_prep():
     match song_data.name:
         "First song name":
             # Do something here
-        "Second song name", "Third song name':
+        "Second song name", "Third song name":
             # Do something that is common between both of these songs
         # ...
 
