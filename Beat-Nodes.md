@@ -21,7 +21,7 @@ Ex. A frequency of 2 and an offset of 1 means the beat node animates on every od
 # Characters
 
 Characters are any object inheriting from `Character.gd` or its derived classes. Any character can be a potential performer.  
-Any character can be flipped by setting its x-value in its scale property to -1.  
+For 2D characters, they can be flipped by setting the x-value in their scale property to -1 (or at least negative).  
 
 It has the following properties:
 * `direction_anims`: The names of the animations that are played depending on the direction of the note.
