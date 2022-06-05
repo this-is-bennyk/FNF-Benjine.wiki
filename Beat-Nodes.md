@@ -20,4 +20,12 @@ Ex. A frequency of 2 and an offset of 1 means the beat node animates on every od
 
 # Characters
 
-Characters are any object inheriting from `Character.gd` or its derived classes. Any character can be a potential performer.
+Characters are any object inheriting from `Character.gd` or its derived classes. Any character can be a potential performer.  
+Any character can be flipped by setting its x-value in its scale property to -1.  
+
+It has the following properties:
+* `direction_anims`: The names of the animations that are played depending on the direction of the note.
+* `anim_pairs_if_flipped`: The names of animations that are reversed when the character is facing the opposite direction. Useful for characters that can be both players and opponents.  
+Note: if you see this not working when you playtest, close the scene with the flipped character, reopen it, and check to see if the character has automatically been rotated to -180 with its y-value of the scale property set to -1 instead of the x. Idk why Godot does this automatically, but if you set it back to a rotation of 0 with a scale of `(-1, 1)`, it will work and stay working permanently.
+* `camera_follow_point_path`: The Position node that the camera lerps to when following a character.
+* `icon`: A HealthIcon scene for the level to use. MUST be a node that inherits from `HealthIcon.gd` (or at least be compatible with your HUD).
