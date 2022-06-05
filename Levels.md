@@ -93,3 +93,10 @@ In theory, you can also override other parts of the level if you know what you'r
 
 ## Textboxes
 Currently, modded textboxes aren't supported, but I will be fixing that asap
+
+## Manual Changes
+Most aspects of basic levels are guaranteed to work with whatever settings players have on (ex. scroll type, song speed, etc.). In the future, there will be helper scripts and QoL changes to ensure all aspects of basic levels work with the player's current settings.  
+There is no guarantee like this for advanced levels, however. There are so many things a mod team may want to do in a level that I simply can't account for, so if you're doing some fancy stuff, keep these things in mind:
+* _Song Speed_: In Freeplay, players can change how fast or slow the song can go. If you have hardcoded timings, be sure to multiply them by `Conductor.pitch_scale`.
+* _Scroll Type_: Lanes affected by movement code and shaders are a pretty common sight in rhythm games, and FNF mods are no exception. However, keep in mind that players can change their scroll type preference, so if you do have fancy lane animations, be aware of what the player might choose. Currently, switching scroll types mid-song isn't automatic, but may be in future.
+* _Botplay_: Players can turn on botplay in Freeplay, and developers can enable and disable it any time during a song. If you have harmful notes that only the player should miss, be sure to make the player's harmful notes have `ai_miss` turned on. (If both the opponent and the player should miss these notes, turn on the same property for the opponent's harmful notes as well.)
