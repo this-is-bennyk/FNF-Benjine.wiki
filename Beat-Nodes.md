@@ -1,6 +1,6 @@
 Beat nodes are any node that inherit from `BeatNode.gd` or its derived classes.  
 They automatically respond to the Conductor by performing an animation on a given interval of quarter notes when a song is playing.  
-They also automatically scale when the speed of the song is increased in Freeplay.
+They also automatically scale their animation speed when the speed of the song is increased in Freeplay.
 
 It has the following properties:
 * `anim_player_path`: NodePath to the AnimationPlayer to use for the idle animation. Assumes the animation player is a child of the node by default.
