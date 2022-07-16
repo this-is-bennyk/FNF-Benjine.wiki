@@ -3,7 +3,7 @@ They automatically respond to the Conductor by performing an animation on a give
 They also automatically scale their animation speed when the speed of the song is increased in Freeplay.
 
 It has the following properties:
-* `anim_player_path`: NodePath to the AnimationPlayer to use for the idle animation. Assumes the animation player is a child of the node by default.
+* `anim_player_path`: NodePath to the animation player to use for the idle animation. Assumes the animation player is a child of the node by default.
 * `idle_anim_name`: Name of the animation to play every interval. By default, assumes an animation called `Idle`.  
 Note: inheriting classes may ignore this property if they plan to use more than 1 animation for the idle.
 * `idle_frequency`: The interval of quarter notes to play the animation on.  
