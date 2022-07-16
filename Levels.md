@@ -5,10 +5,10 @@ To create a basic level, it is recommended to duplicate `Level2D` from the templ
 You can then customize the following export variables of the `Level`:
 * _Performers_: Performers are characters that respond to notes being hit/missed in some shape or form. They are defined by a performer name and a character name. All performers are optional; leave the character name blank if you don't need to use it.
     * _Player_: The character that responds to the player's actions and step zone. There can only be one player (currently).
-    * _AI_ (typically _Opponents_): A character / characters that respond to their corresponding step zone. There are typically 0-1 opponents, but you can have as many as you'd like if your character has more step zones.
+    * _AI_ (typically _Opponents_): A character / characters that respond to their corresponding step zone. There are typically 0-1 opponents, but you can have as many as you'd like if your chart has more step zones.
     * _Metronome_: A character that responds to the player missing notes. There can be only one metronome (currently).
 * _Characters_: Characters are any beat node that inherits from `Character.gd` that could be used as a performer. They are defined by a name and a NodePath to the character in the level. You MUST define all characters in a scene, even if they are not immediately in use at the start of the level. The exception is if you have no performers.
-* _Step Zones_: Step zones are collections of lanes, taken from DDR terminology. Step zones are typically visible to the player, but not always (ex. Pico on the speakers in Week 7, or when middlescroll is on). They are defined by a name and a NodePath to the step zone. In order for the correct lane data from a chart to be matched with a step zone, their names MUST be the same.
+* _Step Zones_: Step zones are collections of lanes of notes, taken from DDR terminology. Step zones are typically visible to the player, but not always (ex. Pico on the speakers in Week 7, or when middlescroll is on). They are defined by a name and a NodePath to the step zone. In order for the correct lane data from a chart to be matched with a step zone, their names MUST be the same.
 * _HUD_: A node that shows the stats and health of the player. For 2D levels, it will typically also hold the step zones.
 * _Default Position_: The fallback position for the camera if no performers exist.
 
@@ -28,8 +28,14 @@ func set_preload_variables():
         preload("path/to/your_sound_3.ogg/mp3"),
         preload("path/to/your_sound_4.ogg/mp3")
     ]
+
     popup_combo = preload("path/to/your_popup_combo_scene.tscn/scn")
-    # Miss sounds will be put here as well asap
+
+    miss_sounds = [
+	preload("res://assets/sounds/missnote1.ogg"),
+	preload("res://assets/sounds/missnote2.ogg"),
+	preload("res://assets/sounds/missnote3.ogg")
+    ]
 
 func handle_prev_transition():
     # For creating custom transitions into your level.
@@ -48,6 +54,13 @@ func do_pre_level_story_event():
 
 func do_pre_level_freeplay_event():
     # Same deal as do_pre_level_story_event, but is called during freeplay instead of story mode.
+
+func do_post_level_story_event():
+    # Similar deal as do_pre_level_story_event, but is called at the end of the level.
+    # There's slightly more to account for at the end of the level during Story Mode, so be sure to check the source code of this function.
+
+func do_post_level_freeplay_event():
+    # Similar deal as do_post_level_story_event, but is called during freeplay instead of story mode.
 
 func do_level_specific_prep():
     # A special function that typically does nothing in a basic level.
