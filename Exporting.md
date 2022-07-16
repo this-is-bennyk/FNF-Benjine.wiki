@@ -1,5 +1,5 @@
 ## Mods
-See the main project page / PCK Packer information.
+See the main project page for information on exporting Benjine mods.
 
 ## The Benjine  
 If you wish to export your own version of the Benjine, an additional step is required.  
