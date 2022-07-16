@@ -4,6 +4,7 @@ For any ParallaxLayer you add to a ParallaxBackground, if you want it to act lik
 2. Calculate the offset:
     * x: `-640+(640*[x-value of scale])`
     * y: `-360+(360*[y-value of scale])`
+Note that you can copy and paste this expression into the number field using your scale values.
 
 ## How to lerp like HaxeFlixel
 Use `GodotX.get_haxeflixel_lerp([your lerp constant])`.
